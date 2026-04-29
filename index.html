@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DragDrop App Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-bar">
+        <div>
+          <span class="badge">Drag & Drop Builder</span>
+          <h1>Mobile App Studio</h1>
+          <p>Design a beautiful app UI. Drag elements from the left into the phone.</p>
+        </div>
+        <div class="top-actions">
+          <button class="ghost" id="previewToggle">Preview</button>
+          <button class="primary" id="shareBtn">Share App</button>
+        </div>
+      </header>
+
+      <div class="builder">
+        <aside class="sidebar">
+          <h2>Elements</h2>
+          <p class="sidebar-subtitle">Drag into the phone</p>
+          <div class="palette" id="palette"></div>
+        </aside>
+
+        <main class="phone-area">
+          <div class="phone-frame">
+            <div class="phone-header">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <div class="status">12:45</div>
+            </div>
+            <div class="canvas" id="canvas">
+              <div class="canvas-empty">
+                <h3>Start Building</h3>
+                <p>Drop elements here to create your app screen.</p>
+              </div>
+            </div>
+            <div class="phone-footer">Swipe to explore</div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <div class="sheet" id="propertySheet">
+      <div class="sheet-header">
+        <h3 id="sheetTitle">Element Settings</h3>
+        <button class="ghost" id="closeSheet">Close</button>
+      </div>
+      <div class="sheet-body" id="sheetBody"></div>
+    </div>
+
+    <div class="toast" id="toast">Link copied to clipboard</div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
