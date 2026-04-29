@@ -290,6 +290,15 @@ button.ghost {
   font-weight: 600;
 }
 
+.secondary-button {
+  background: #eef2ff;
+  color: var(--primary);
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid rgba(91, 108, 255, 0.25);
+  font-weight: 600;
+}
+
 .card {
   background: #f4f6fb;
   border-radius: 16px;
@@ -299,11 +308,49 @@ button.ghost {
   gap: 10px;
 }
 
+.hero {
+  background: linear-gradient(120deg, rgba(91, 108, 255, 0.15), rgba(91, 108, 255, 0.02));
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero h3 {
+  font-size: 18px;
+}
+
+.hero p {
+  color: var(--muted);
+}
+
+.list-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .list-item {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 10px 12px;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px solid var(--stroke);
+}
+
+.list-item span {
+  font-weight: 600;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
   border-radius: 12px;
   background: #f9fafb;
   border: 1px solid var(--stroke);
@@ -334,6 +381,18 @@ button.ghost {
 
 .toggle.active span {
   left: 22px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.image-box .caption {
+  color: var(--muted);
+  font-size: 12px;
 }
 
 .sheet {
@@ -396,6 +455,26 @@ button.ghost {
 
 .toast.show {
   transform: translate(-50%, 0);
+}
+
+body.preview .sidebar,
+body.preview .top-bar,
+body.preview .sheet {
+  display: none;
+}
+
+body.preview .builder {
+  grid-template-columns: 1fr;
+}
+
+body.preview .canvas-element {
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+body.preview .element-header {
+  display: none;
 }
 
 @media (max-width: 980px) {
